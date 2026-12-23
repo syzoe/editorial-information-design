@@ -540,115 +540,6 @@ def bridge():
     )
 
 
-def switchback():
-    clay = "#A85A52"
-    ivory = "#F6EEE2"
-    honey = "#F3CD6E"
-    page(clay)
-    text(900, 90, "THE FIVE-DAY VIDEO BLUEPRINT", 56, "white", True, "mm", 1590)
-    stages = [
-        (
-            "Spot it",
-            "MONDAY",
-            "Read the questions in|your inbox.",
-            "Save one that keeps|coming up.",
-        ),
-        (
-            "Choose it",
-            "TUESDAY",
-            "Pick a situation you|can demonstrate.",
-            "Example: a quote that|got no reply.",
-        ),
-        (
-            "Rewrite it",
-            "WEDNESDAY",
-            "Start with “Have you|decided yet?”",
-            "Try “Would a comparison|help you choose?”",
-        ),
-        (
-            "Film it",
-            "THURSDAY",
-            "Read both versions|out loud.",
-            "Pause so viewers can|hear the difference.",
-        ),
-        (
-            "Share it",
-            "FRIDAY",
-            "Post the clip with|both lines on screen.",
-            "Ask viewers what they|would say instead.",
-        ),
-    ]
-    for number, ((x, y), (name, period, first, second)) in enumerate(
-        zip([(80, 215), (640, 215), (1200, 215), (1200, 795), (640, 795)], stages), 1
-    ):
-        d.rounded_rectangle(
-            pt(x, y, x + 520, y + 431), radius=88, outline=ivory, width=14
-        )
-        dot(x + 260, y, 43, ivory)
-        dot(x + 260, y, 36, clay)
-        text(x + 260, y - 1, str(number), 45, "white", True)
-        heading = copy_for(name).upper()
-        size = 50
-        while size > 30 and font(size, True).getlength(heading) > 920:
-            size -= 1
-        if not heading or font(size, True).getlength(heading) > 920:
-            raise ValueError("Shorten the step title: " + heading)
-        face = font(size, True)
-        left = x + 260 - face.getlength(heading) / 4
-        d.text(pt(left, y + 93), heading[0], font=face, fill=honey, anchor="lm")
-        d.text(
-            pt(left + face.getlength(heading[0]) / 2, y + 93),
-            heading[1:],
-            font=face,
-            fill="white",
-            anchor="lm",
-        )
-        text(x + 260, y + 150, period, 31, honey, True, "mm", 440)
-        line([x + 70, y + 182, x + 450, y + 182], ivory, 3)
-        for offset, body in [(225, first), (326, second)]:
-            dot(x + 53, y + offset, 5, honey)
-            lines(x + 80, y + offset, body, 29, "white", False, "lm", 408)
-    for start, end, y in [(603, 634, 430), (1163, 1194, 430), (1197, 1166, 1010)]:
-        arrow(start, y, end, y, ivory, 7, 28)
-    line([1460, 652, 1460, 754], ivory, 7)
-    text(340, 942, "ONE QUESTION", 49, honey, True, "mm", 513)
-    lines(340, 1017, "FIVE DAYS TO MAKE|ONE USEFUL VIDEO.", 33, ivory, True, "mm", 505)
-
-
-def orbit():
-    slate = "#2E3A47"
-    cyan = "#40C4DC"
-    wheat = "#F0D682"
-    page(slate)
-    text(900, 90, "THE CLIENT FEEDBACK BLUEPRINT", 56, "white", True, "mm", 1590)
-    d.ellipse(pt(330, 282, 1470, 1190), outline=cyan, width=32)
-    stages = [
-        ("target", "PICK A TOPIC", "Choose a question|clients often ask."),
-        ("message", "LISTEN", "Capture the words|they actually use."),
-        ("page", "DRAFT", "Write one specific|example."),
-        ("play", "RECORD", "Show how the new|wording sounds."),
-        ("mail", "PUBLISH", "Invite viewers to|share a question."),
-        ("check", "REVIEW", "Use their replies to|pick the next topic."),
-    ]
-    positions = [
-        (640, 175),
-        (1180, 405),
-        (1180, 835),
-        (640, 1065),
-        (100, 835),
-        (100, 405),
-    ]
-    for number, ((x, y), (kind, heading, body)) in enumerate(zip(positions, stages), 1):
-        d.rounded_rectangle(
-            pt(x, y, x + 520, y + 206), radius=68, outline=cyan, fill=slate, width=14
-        )
-        line([x + 128, y + 34, x + 128, y + 172], wheat, 5)
-        icon(x + 64, y + 103, kind, "white")
-        text(x + 152, y + 52, str(number), 38, wheat, True, "lm")
-        text(x + 190, y + 52, heading, 33, "white", True, "lm", 305)
-        lines(x + 152, y + 111, body, 28, "#E1EBF2", False, "lm", 346)
-
-
 def venn(colors):
     global im
     size = (3600, 2800)
@@ -789,8 +680,6 @@ LAYOUTS = {
     "before-after": before_after,
     "equation": equation,
     "bridge": bridge,
-    "switchback": switchback,
-    "orbit": orbit,
 }
 
 

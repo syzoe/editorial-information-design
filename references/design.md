@@ -1,12 +1,7 @@
 # Selecting and art-directing a layout
 
-## The two blueprints
+## Twelve layouts
 
-**Switchback** uses a terracotta field (#A85A52), cream rules (#F6EEE2), white copy and honey highlights (#F3CD6E). Preserve the circle straddling each border. Read across the top from 1 to 3, descend on the right and finish at the lower centre. Reserve the lower left for a short takeaway. Highlight the first letter of each verb. Spell a mnemonic only if it reads naturally. Each panel has a short title, a time or category label, and two bullets of up to two lines each. Keep those lines near 23 characters in English.
-
-**Orbit** anchors six panels at the top, upper right, lower right, bottom, lower left and upper left. Draw the cyan ellipse (#40C4DC) behind opaque slate panels (#2E3A47). Keep the middle open. Separate one line icon from each short heading and two-line caption with a yellow rule (#F0D682). Keep each caption line near 20 characters. Use a final step that feeds the first. Replace the six icon choices in the orbit function when the subject changes.
-
-## Twelve alternatives
 
 | Layout | Select when | Composition check |
 |---|---|---|
