@@ -1,0 +1,4 @@
+interface:
+  display_name: "Editorial Information Design"
+  short_description: "Create editorial diagrams and illustrated blueprints"
+  default_prompt: "Use $editorial-information-design to turn my notes into a single clear editorial infographic."
